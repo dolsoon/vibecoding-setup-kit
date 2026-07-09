@@ -1,0 +1,23 @@
+{
+  "//": "이 파일은 참고용 사본입니다. 실제로는 2_install.ps1 이 아래 경로에 자동으로 써 넣습니다:",
+  "//path": "%LOCALAPPDATA%\\Microsoft\\Windows Terminal\\Fragments\\VibeCoding\\vibecoding.json",
+  "profiles": [
+    {
+      "name": "OpenCode (수업앱)",
+      "commandline": "wsl.exe -- bash -lic \"apps; exec bash -l\"",
+      "icon": "🧑‍🏫",
+      "colorScheme": "One Half Dark"
+    },
+    {
+      "name": "OpenCode (워크숍-test)",
+      "commandline": "wsl.exe -- bash -lic \"cd ~/apps/test && opencode; exec bash -l\"",
+      "icon": "🧪",
+      "colorScheme": "One Half Dark"
+    },
+    {
+      "name": "Ubuntu 개발",
+      "commandline": "wsl.exe -- bash -lic \"cd ~ && exec bash -l\"",
+      "icon": "🐧"
+    }
+  ]
+}
